@@ -2,7 +2,6 @@
 node = "24"
 uv = "latest"
 python = "3.14"
-herdr = "latest"
 "npm:@openai/codex" = "latest"
 "npm:@zed-industries/codex-acp" = "latest"
 "pipx:awscli-local" = "latest"

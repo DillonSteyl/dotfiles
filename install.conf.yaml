@@ -26,8 +26,6 @@
       force: true
     ~/.config/ghostty/config:
       path: ghostty/config
-    ~/.config/herdr/config.toml:
-      path: herdr/config.toml
     ~/.config/git/hooks:
       path: git-hooks
     ~/.config/mise/config.toml:
