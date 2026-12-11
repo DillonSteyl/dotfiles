@@ -32,6 +32,8 @@
       path: git-hooks
     ~/.config/mise/config.toml:
       path: mise/config.toml
+    ~/.config/zellij/config:
+      path: zellij/config
 
 - shell:
     - touch ~/.config/shell/secrets.env

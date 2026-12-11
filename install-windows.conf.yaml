@@ -2,11 +2,11 @@
     link:
       relink: true
 
-- clean: ['~']
+- clean: ["~"]
 
 - create:
-  - ${LOCALAPPDATA}/lazygit
-  - ~/Documents/PowerShell
+    - ${LOCALAPPDATA}/lazygit
+    - ~/Documents/PowerShell
 
 - link:
     ${LOCALAPPDATA}/nvim:
@@ -20,4 +20,5 @@
       path: starship/starship.toml
     ~/.wezterm.lua:
       path: wezterm/.wezterm.lua
-
+    ${APPDATA}/Zellij/config:
+      path: zellij/config
