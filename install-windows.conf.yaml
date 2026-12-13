@@ -22,3 +22,9 @@
       path: wezterm/.wezterm.lua
     ${APPDATA}/Zellij/config:
       path: zellij/config
+    ~/.pi/agent/settings.json:
+      path: pi/agent/settings.json
+    ~/.pi/agent/keybindings.json:
+      path: pi/agent/keybindings.json
+    ~/.pi/agent/prompts:
+      path: pi/agent/prompts

@@ -1,0 +1,6 @@
+{
+  "tui.altScreen.lineUp": "shift+up",
+  "tui.altScreen.lineDown": "shift+down",
+  "tui.altScreen.halfPageUp": "shift+pageUp",
+  "tui.altScreen.halfPageDown": "shift+pageDown"
+}
