@@ -75,7 +75,7 @@ web_client {
 // Choose the path to the default shell that zellij will use for opening new panes
 // Default: $SHELL
 // 
-// default_shell "fish"
+default_shell "pwsh.exe"
  
 // Choose the path to override cwd that zellij will use for opening new panes
 // 
@@ -410,7 +410,6 @@ terminal {
     terminal_requests "new_session"
 }
 show_startup_tips false
-default_shell "pwsh"
 pane_frame_style "full"
 ui {
     pane_frames {

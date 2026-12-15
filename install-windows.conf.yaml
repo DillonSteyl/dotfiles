@@ -20,8 +20,9 @@
       path: starship/starship.toml
     ~/.wezterm.lua:
       path: wezterm/.wezterm.lua
-    ${APPDATA}/Zellij/config:
-      path: zellij/config
+    ${APPDATA}/Zellij/config/config.kdl:
+      path: zellij/config-windows.kdl
+      create: true
     ~/.pi/agent/settings.json:
       path: pi/agent/settings.json
     ~/.pi/agent/keybindings.json:

@@ -30,8 +30,9 @@
       path: git-hooks
     ~/.config/mise/config.toml:
       path: mise/config.toml
-    ~/.config/zellij/config:
-      path: zellij/config
+    ~/.config/zellij/config.kdl:
+      path: zellij/config.kdl
+      create: true
     ~/.pi/agent/settings.json:
       path: pi/agent/settings.json
     ~/.pi/agent/keybindings.json:
