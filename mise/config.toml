@@ -11,6 +11,7 @@ python = "3.14"
 "npm:@posthog/cli" = "latest"
 "npm:@earendil-works/pi-coding-agent" = "latest"
 "npm:clerk" = "latest"
+zellij = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node"]
