@@ -405,8 +405,8 @@ web_client {
 // host_notification_protocol "auto"
 theme "catppuccin-mocha"
 terminal {
-    font "Departure Mono"
-    font_size 16
+    font "CommitMono Nerd Font"
+    font_size 14
     terminal_requests "new_session"
 }
 show_startup_tips false
