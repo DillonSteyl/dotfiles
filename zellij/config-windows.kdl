@@ -406,8 +406,9 @@ default_shell "pwsh.exe"
 theme "catppuccin-mocha"
 terminal {
     font "CommitMono Nerd Font"
-    font_size 13
+    font_size 16
     terminal_requests "new_session"
+    padding_top 6
 }
 show_startup_tips false
 pane_frame_style "full"
@@ -416,3 +417,4 @@ ui {
         rounded_corners true
     }
 }
+mouse_hover_effects false
