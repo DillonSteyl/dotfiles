@@ -18,6 +18,10 @@
       path: shell/powershell_profile.ps1
     ~/.config/starship.toml:
       path: starship/starship.toml
+    ~/.config/mise/config.toml:
+      path: mise/config.toml
+      create: true
+      force: true
     ~/.wezterm.lua:
       path: wezterm/.wezterm.lua
     ${APPDATA}/Zellij/config/config.kdl:
