@@ -7,6 +7,7 @@
 - create:
     - ${LOCALAPPDATA}/lazygit
     - ~/Documents/PowerShell
+    - ~/.pi/agent
 
 - link:
     ${LOCALAPPDATA}/nvim:
@@ -27,8 +28,8 @@
     ${APPDATA}/Zellij/config/config.kdl:
       path: zellij/config-windows.kdl
       create: true
-    ~/.pi/agent/settings.json:
-      path: pi/agent/settings.json
+    ~/.pi/agent/mcp.json:
+      path: pi/agent/mcp.json
     ~/.pi/agent/keybindings.json:
       path: pi/agent/keybindings.json
     ~/.pi/agent/prompts:

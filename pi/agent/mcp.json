@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "linear": {
+      "url": "https://mcp.linear.app/mcp"
+    },
+    "notion": {
+      "url": "https://mcp.notion.com/mcp"
+    },
+    "posthog": {
+      "url": "https://mcp.posthog.com/mcp",
+      "description": "PostHog product analytics and feature flags"
+    },
+    "circleback": {
+      "url": "https://circleback.ai/api/mcp"
+    }
+  }
+}
