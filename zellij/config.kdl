@@ -405,11 +405,13 @@ web_client {
 // host_notification_protocol "auto"
 theme "catppuccin-mocha"
 terminal {
-    font "CommitMono Nerd Font"
+    font "CaskaydiaCove NF"
     font_size 16
 
     terminal_requests "new_session"
     padding_top 6
+    opacity 0.95
+    blur true
 }
 show_startup_tips false
 pane_frame_style "full"
@@ -419,3 +421,7 @@ ui {
     }
 }
 mouse_hover_effects false
+stacked_pane_list false
+attention {
+    done_threshold_secs 3
+}
