@@ -34,6 +34,9 @@
     ~/.config/zellij/config.kdl:
       path: zellij/config.kdl
       create: true
+    ~/.config/tuicr/config.toml:
+      path: tuicr/config.toml
+      create: true
     ~/.pi/agent/mcp.json:
       path: pi/agent/mcp.json
     ~/.pi/agent/keybindings.json:

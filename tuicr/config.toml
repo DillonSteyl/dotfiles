@@ -1,0 +1,5 @@
+# Options: https://github.com/agavra/tuicr/blob/main/docs/CONFIG.md
+appearance = "system"
+theme_dark = "catppuccin-mocha"
+theme_light = "solarized-light"
+editor = "nvim"

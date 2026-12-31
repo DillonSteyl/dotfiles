@@ -28,6 +28,9 @@
     ${APPDATA}/Zellij/config/config.kdl:
       path: zellij/config-windows.kdl
       create: true
+    ${APPDATA}/tuicr/config.toml:
+      path: tuicr/config.toml
+      create: true
     ~/.pi/agent/mcp.json:
       path: pi/agent/mcp.json
     ~/.pi/agent/keybindings.json:
