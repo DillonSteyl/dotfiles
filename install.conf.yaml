@@ -11,7 +11,7 @@
 
 - link:
     ~/.zshrc:
-      path: .zshrc
+      path: shell/zshrc
       force: true
     ~/.config/nvim:
       path: nvim

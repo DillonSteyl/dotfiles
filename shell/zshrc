@@ -33,7 +33,8 @@ alias rnw='wezterm cli rename-workspace'
 alias rnt='wezterm cli set-tab-title'
 
 # Default Editor
-export EDITOR=nvim
+export VISUAL=nvim
+export EDITOR="$VISUAL"
 
 # Secrets
 secrets_file="$XDG_CONFIG_HOME/shell/secrets.env"
